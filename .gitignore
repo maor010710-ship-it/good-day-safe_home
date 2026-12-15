@@ -1,0 +1,7 @@
+node_modules/
+dist/
+discord.json
+Episodes/*
+!Episodes/README.txt
+*.log
+.DS_Store
